@@ -83,11 +83,8 @@ Completed a project focused on banking process automation, financial workflows, 
 ---
 
 
----
-
 🏆 Certifications & Badges
 
-Databricks Academy
 
 <p align="left">
   <a href="https://credentials.databricks.com/3886ff8c-59ef-4b07-823d-947e26446dea">
@@ -98,15 +95,6 @@ Databricks Academy
   </a>
 </p>
 
-1. Academy Accreditation – Databricks Fundamentals
-
-Verify Credential
-
-2. Knowledge Badge – Introduction to Python for Data Science and Data Engineering
-
-Verify Credential
-
-Issued by Databricks Academy.
 
 ---
 
