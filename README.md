@@ -119,8 +119,6 @@ Completed a project focused on banking process automation, financial workflows, 
 
 ## 🌐 Connect With Me
 
-**Aspiring Data Engineer | SQL | Python | Data Warehousing**
-======================
 <p align="left">
   <a href="https://www.linkedin.com/in/abdalbagi-mokhtar-25151a296">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
