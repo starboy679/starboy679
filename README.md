@@ -102,6 +102,42 @@ Completed a project focused on banking process automation, financial workflows, 
 
 ---
 
+
+
+
+
+⸻
+
+
+
+
+
+⸻
+
+🏆 Certifications & Badges
+
+Databricks Academy
+
+<p align="left">
+  <a href="https://credentials.databricks.com/3886ff8c-59ef-4b07-823d-947e26446dea">
+    <img src="https://api.accredible.com/v1/credentials/03f1rw9s/artifact/badge" alt="Databricks Fundamentals Accreditation" width="150" />
+  </a>
+  <a href="https://credentials.databricks.com/1d5d5248-04df-4530-8804-2a385166d5d1">
+    <img src="https://api.accredible.com/v1/credentials/10lc4wph/artifact/badge" alt="Introduction to Python for Data Science and Data Engineering" width="150" />
+  </a>
+</p>
+
+1. Academy Accreditation – Databricks Fundamentals
+
+Verify Credential
+
+2. Knowledge Badge – Introduction to Python for Data Science and Data Engineering
+
+Verify Credential
+
+Issued by Databricks Academy.
+-----------
+
 ## 🌐 Connect With Me
 
 **Aspiring Data Engineer | SQL | Python | Data Warehousing**
