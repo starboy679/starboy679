@@ -96,21 +96,12 @@ Completed a project focused on banking process automation, financial workflows, 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=starboy679&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=starboy679&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=starboy679&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
 </p>
 
----
-
-
-
-
-
-⸻
-
-
-
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=starboy679&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+</p>
 
 ⸻
 
