@@ -104,19 +104,10 @@ Completed a project focused on banking process automation, financial workflows, 
 ## 📚 Currently Learning
 
 - Python for Data Engineering.
-- Databricks and Apache Spark.
+- Databricks.
 - Building scalable data pipelines.
 - Advanced SQL and Data Warehousing.
 - End-to-end ETL workflows.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=starboy679&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=starboy679&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 
