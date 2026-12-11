@@ -87,8 +87,12 @@ Completed a project focused on banking process automation, financial workflows, 
 
 
 <p align="left">
+  <a href="https://www.credential.net/f7f9eb84-f944-4418-8d16-19e5b374f9c9">
+  <img src="https://api.accredible.com/v1/credentials/p2yskfxl/artifact/badge"
+       width="150"alt="Snowflake Hands-On Essentials: Data Warehousing Workshop" />
+</a>
   <a href="https://credentials.databricks.com/3f2b360a-9414-47d9-9c8c-f2a2d2e66b0f">
-    <img src="https://api.accredible.com/v1/credentials/31wiak9j/artifact/badge" width="140" alt="Building ETL Pipelines with SQL" />
+    <img src="https://api.accredible.com/v1/credentials/31wiak9j/artifact/badge" width="150" alt="Building ETL Pipelines with SQL" />
   </a>
   <a href="https://credentials.databricks.com/1d5d5248-04df-4530-8804-2a385166d5d1">
     <img src="https://api.accredible.com/v1/credentials/10lc4wph/artifact/badge" alt="Introduction to Python for Data Science and Data Engineering" width="150" />
